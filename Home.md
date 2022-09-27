@@ -22,4 +22,8 @@ export default { fetch: comet() }
 ```
 And that's it, you can start developing your serverless application!
 
+### Dependencies
+Comet currently depends on [zod][zod-url] for schema validation and type support. It is at the moment mandatory to have zod installed alongside Comet.
+
 [wrangler-url]: https://developers.cloudflare.com/workers/wrangler/get-started/
+[zod-url]: https://github.com/colinhacks/zod
