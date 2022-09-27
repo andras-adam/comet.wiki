@@ -1,4 +1,4 @@
-# Middleware
+### Introduction
 
 Middleware make it easy to reuse functionality between routes without duplicating code. They can be global or local, and run before or after the route handler. The middleware and the response handler together form the middleware chain. The next handler in the chain must always be called with the `event.next()` function, unless a response was sent from the handler.
 
