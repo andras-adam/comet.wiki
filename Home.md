@@ -10,8 +10,14 @@ Then install this library from the npm package registry
 ```bash
 npm install @neoaren/comet
 ```
-Finally, export a fetch handler in your entry file, such as `index.ts`
+Finally, add some routes and export a fetch handler in your entry file, such as `index.ts`
 ```ts
+import { comet, useRoute } from '@neoaren/comet'
+
+useRoute({ pathname: '/api', method: 'GET' }, event => {  
+  return event.reply.ok({ message: 'Hello world!' })  
+})
+
 export default { fetch: comet() }
 ```
 And that's it, you can start developing your serverless application!
