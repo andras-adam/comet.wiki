@@ -3,7 +3,7 @@ Some setups might require multiple separate servers to be running. This can be a
 ```ts
 useRoute({
   server: 'my-server'
-}, event => { ... })
+}, event => { /* ... */ })
 
 export default {
   fetch: comet({ name: 'my-server' })
